@@ -170,9 +170,12 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .talk .btn{background:#fff;color:#0e1a2e}
 .talk .btn.ghost{background:transparent;color:#fff}
 
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding:28px max(5vw,18px) 90px;color:var(--mute);font-size:14.5px;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding:28px max(5vw,18px) 90px;color:var(--mute);font-size:14.5px;border-top:1px solid var(--line)}
 .foot p{margin:0}
-.social{display:flex;gap:18px}
+.social{display:flex;gap:10px}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);color:#dbe3f0;transition:background .2s,color .2s,transform .2s}
+.social a:hover{background:var(--hot);color:#fff;transform:translateY(-2px)}
+.social svg{width:20px;height:20px}
 .foot a{text-underline-offset:4px}
 
 @media(prefers-reduced-motion:reduce){
