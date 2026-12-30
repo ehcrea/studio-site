@@ -114,7 +114,7 @@
     ['Opto-Mechanical Calculators', 'Lens mounts, windows, prisms and bonds, checked against the book examples.', 'opto-mechanical-calculators/', 'opto-mechanical-calculators'],
     ['Galvanic Corrosion Checker', 'Will two metals in contact corrode? Anode, area ratio and a colour-coded risk.', 'galvanic-corrosion-checker/', 'galvanic-corrosion-checker'],
     ['MIL-STD-810 Vibration & Shock Selector', 'Turn a product life cycle into Method 514.8 and 516.8 test levels.', 'mil-std-810-toolkit/', 'mil-std-810-vibration-shock-selector'],
-    ['EMI/EMC Design Calculators', 'Emissions and limits, PCB layout, decoupling, filters and shielding.', 'emi-emc-calculators/', '']
+    ['EMI/EMC Design Calculators', 'Emissions and limits, PCB layout, decoupling, filters and shielding.', 'emi-emc-calculators/', 'emi-emc-calculators']
   ];
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   $('toolGrid').innerHTML = tools.map(([n, d, url, pic]) => `
