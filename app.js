@@ -59,7 +59,7 @@
     ['aircraft', 11000, 0.5, 'Cruising altitude'],
     ['rocket', 400000, 0.75, 'Low Earth orbit'],
     ['moon', 384400000, 1, 'The Moon'],
-    ['tools', 0, 0, 'Back on Earth']
+    ['apps', 0, 0, 'Back on Earth']
   ].map(([id, m, g, n]) => ({ el: $(id), m, g, n, y: 0 }));
 
   const measure = () => {
