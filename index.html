@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ehcrea studio</title>
+<meta name="claude:search" content="The home page of ehcrea, a small studio that makes iPhone games and apps, interactive guides to ships, aircraft and rockets, and free engineering calculators. Visitors drag the sun over an Amsterdam canal scene, scroll from canal level up to the Moon with an altimeter, and launch a rocket. Illustrated, colourful one-page studio website.">
+<meta name="description" content="ehcrea is Eren Tozlu's studio in Eindhoven: Grachtje, a canal house building game coming to iPhone and iPad; Ship, Aircraft and Rocket Knowledge guides; free engineering calculators; Renew and Balcony Bloom on the App Store.">
+<link rel="canonical" href="https://studio.ehcrea.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ehcrea: from the canal to the Moon">
+<meta property="og:description" content="A canal house building game, guides to ships, aircraft and rockets, and free engineering calculators.">
+<meta property="og:url" content="https://studio.ehcrea.com/">
+<meta property="og:image" content="https://studio.ehcrea.com/img/og-image.jpg">
+<meta name="theme-color" content="#0A1322">
+<link rel="icon" href="img/icon-grachtje.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ehcrea","url":"https://ehcrea.com/","founder":{"@type":"Person","name":"Eren Tozlu","url":"https://erentozlu.com"},"sameAs":["https://www.instagram.com/ehcrea.studio","https://www.facebook.com/ehcrea.studio","https://www.tiktok.com/@ehcrea.studio"]}
+</script>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="ehcrea, back to top">ehcrea<span>.</span></a>
+  <nav aria-label="Sections">
+    <a href="#grachtje">Grachtje</a>
+    <a href="#guides">Guides</a>
+    <a href="#tools">Tools</a>
+    <a href="#apps">Apps</a>
+    <a class="pill" href="#contact">Get in touch</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO: the sun slider sets the hour, the sky and the ink -->
+<section class="hero" id="hero" data-hour="12">
+  <div class="hero-text">
+    <p class="kicker">A studio by Eren Tozlu, Eindhoven</p>
+    <h1>Build a city. Sail a ship. Fly a plane. Launch a rocket.</h1>
+    <p class="lead">ehcrea makes games and apps for iPhone, interactive guides to big machines, and free calculators for engineers. Scroll down and you go from canal level to the Moon.</p>
+    <div class="cta">
+      <a class="btn" href="#grachtje">Start at the canal</a>
+      <a class="btn ghost" href="#tools">Engineering tools</a>
+    </div>
+  </div>
+  <figure class="sunbox">
+    <div class="frames">
+      <img id="dayA" src="img/day-12.webp" alt="Grachtje: an Amsterdam canal with brick canal houses, a bridge, trees and a tram, at the chosen time of day" width="1120" height="630">
+      <img id="dayB" src="img/day-12.webp" alt="" width="1120" height="630" aria-hidden="true">
+      <span class="soon">Grachtje · coming soon</span>
+    </div>
+    <div class="sunrow">
+      <label for="sun">Drag the sun</label>
+      <input id="sun" type="range" min="0" max="9" step="1" value="3" aria-describedby="clock">
+      <output id="clock" for="sun">12:00</output>
+    </div>
+  </figure>
+</section>
+
+<!-- Altimeter -->
+<aside class="alt" id="alt" aria-hidden="true">
+  <div class="alt-track"><div class="alt-fill" id="altFill"></div></div>
+  <ol class="alt-stops">
+    <li>Moon</li><li>Orbit</li><li>Sky</li><li>Sea</li><li>Canal</li>
+  </ol>
+  <div class="alt-read"><span id="altVal">0 m</span><small id="altName">Canal level</small></div>
+</aside>
+
+<!-- GRACHTJE -->
+<section class="band canal" id="grachtje" data-alt="0" data-name="Canal level">
+  <div class="wrap two">
+    <div>
+      <p class="kicker"><img src="img/icon-grachtje.webp" alt="" width="40" height="40"> Grachtje: Canal House Builder · coming soon</p>
+      <h2>Build your own Amsterdam, one canal house at a time.</h2>
+      <p>A calm building game for iPhone and iPad. Draw land, streets and canals with one finger, tap narrow brick houses into place and pick their gables. Then lean back: trams glide past, boats drift by and the windows light up at dusk.</p>
+      <ul class="facts">
+        <li><b>Free</b> no ads, no account</li>
+        <li><b>5</b> Amsterdam neighbourhoods to start in</li>
+        <li><b>20</b> badges to earn</li>
+        <li><b>12</b> languages</li>
+      </ul>
+      <p class="small">Twenty-five landmarks, from the Royal Palace to the Skinny Bridge, come with one optional US$0.99 purchase. The game is being tested now and comes to the App Store soon.</p>
+      <a class="btn light" href="https://grachtje.ehcrea.com/">See Grachtje</a>
+    </div>
+    <div class="phones" id="phones" tabindex="0" aria-label="Grachtje screenshots">
+      <figure><img src="img/tour-draw.webp" alt="Drawing canals and streets with one finger in Grachtje" width="420" height="912" loading="lazy"><figcaption>Draw water, and bridges appear</figcaption></figure>
+      <figure><img src="img/tour-tops.webp" alt="Choosing the gable of a canal house in Grachtje" width="420" height="912" loading="lazy"><figcaption>Seven tops, twelve colours</figcaption></figure>
+      <figure><img src="img/tour-garden.webp" alt="A garden with tulips and a pond next to canal houses" width="420" height="912" loading="lazy"><figcaption>Gardens, boats and tulips</figcaption></figure>
+      <figure><img src="img/tour-jordaan.webp" alt="The ready-made Jordaan neighbourhood in Grachtje" width="420" height="912" loading="lazy"><figcaption>Start in the Jordaan</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES intro -->
+<div class="band sea-intro" id="guides">
+  <div class="wrap">
+    <h2>Follow the water out to sea, then keep climbing.</h2>
+    <p class="lead">Three free guides explain big machines part by part, with labelled drawings, animated lessons, 3D models, a glossary, a quiz and something you can steer yourself. In English, Turkish, Dutch and German.</p>
+  </div>
+</div>
+
+<!-- SHIP -->
+<section class="band sea" id="ship" data-alt="0" data-name="Sea level">
+  <div class="wrap guide">
+    <a class="shot" href="https://ship.ehcrea.com/"><img src="img/ship.webp" alt="Illustration from Ship Knowledge: a container ship cut open, with the rudder, container guide rail and bulbous bow labelled" width="1200" height="587" loading="lazy"></a>
+    <div class="gtext">
+      <h3>Ship Knowledge</h3>
+      <div class="stats">
+        <p><b>49</b> ships and offshore units</p>
+        <p><b>37</b> animated lessons</p>
+        <p><b>142</b> glossary terms</p>
+      </div>
+      <p>From mooring and locks to stability and engines, with a formula sheet and an exam mode. Then take a 15 m sailing yacht out in 3D, with 12 exercises from leaving the harbour to a night entry.</p>
+      <p class="links"><a class="btn light" href="https://ship.ehcrea.com/">Explore Ship Knowledge</a> <a href="https://ship.ehcrea.com/#sail">Set sail in 3D</a> <a href="https://ship.ehcrea.com/#quiz">Take the quiz</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- AIRCRAFT -->
+<section class="band sky" id="aircraft" data-alt="11000" data-name="Cruising altitude">
+  <div class="wrap guide flip">
+    <a class="shot" href="https://aircraft.ehcrea.com/"><img src="img/aircraft.webp" alt="Illustration from Aircraft Knowledge: an airliner taking off at sunset" width="1200" height="587" loading="lazy"></a>
+    <div class="gtext">
+      <h3>Aircraft Knowledge</h3>
+      <div class="stats">
+        <p><b>17</b> aircraft, glider to fighter jet</p>
+        <p><b>16</b> lessons on how they fly</p>
+        <p><b>140</b> glossary terms</p>
+      </div>
+      <p>From a light trainer to a double-deck airliner and a tiltrotor, in labelled drawings and 3D. Then take off, turn and land a two-seat trainer yourself.</p>
+      <p class="links"><a class="btn light" href="https://aircraft.ehcrea.com/">Explore Aircraft Knowledge</a> <a href="https://aircraft.ehcrea.com/#fly">Fly it yourself</a> <a href="https://aircraft.ehcrea.com/#quiz">Take the quiz</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ROCKET -->
+<section class="band space" id="rocket" data-alt="400000" data-name="Low Earth orbit">
+  <div class="wrap">
+    <div class="guide">
+      <div class="pad" id="pad">
+        <img src="img/rocket.webp" alt="Illustration from Rocket Knowledge: a reusable rocket lying on its transporter under a starry sky" width="1200" height="415" loading="lazy">
+        <svg class="bird" id="bird" viewBox="0 0 60 220" aria-hidden="true">
+          <defs>
+            <linearGradient id="bodyG" x1="0" x2="1"><stop offset="0" stop-color="#c9d1dc"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#9aa6b6"/></linearGradient>
+            <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8"/><stop offset=".4" stop-color="#ffb23e"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></linearGradient>
+          </defs>
+          <path class="flame" d="M20 158 Q30 230 40 158 Z" fill="url(#fire)"/>
+          <path d="M18 60 L8 150 L18 146 Z M42 60 L52 150 L42 146 Z" fill="#26364f"/>
+          <path d="M30 4 C44 22 44 40 44 56 L44 150 L16 150 L16 56 C16 40 16 22 30 4 Z" fill="url(#bodyG)"/>
+          <rect x="16" y="96" width="28" height="7" fill="#e8742c"/>
+          <rect x="16" y="64" width="28" height="18" fill="#26364f"/>
+          <circle cx="30" cy="73" r="3" fill="#9ec3ff"/>
+          <path d="M16 150 L44 150 L40 160 L20 160 Z" fill="#3a4860"/>
+        </svg>
+        <div class="count" id="count" aria-live="polite"></div>
+      </div>
+      <div class="gtext">
+        <h3>Rocket Knowledge <span class="new">New</span></h3>
+        <div class="stats">
+          <p><b>11</b> rockets and craft</p>
+          <p><b>17</b> lessons, push to orbit</p>
+          <p><b>33</b> moments in history</p>
+          <p><b>64</b> glossary terms</p>
+        </div>
+        <p>Take a rocket apart in drawings and in 3D, find out what each part does, and learn step by step what it takes to reach space. Meet the seven agencies that fly there, and hear the history read to you.</p>
+        <p class="links"><button class="btn hot" id="launch" type="button">Launch</button> <a class="btn light" href="https://rocket.ehcrea.com/">Explore Rocket Knowledge</a> <a href="https://rocket.ehcrea.com/#quiz">Take the quiz</a></p>
+      </div>
+    </div>
+    <h4 class="missions-h">Three missions to fly yourself</h4>
+    <div class="missions">
+      <a href="https://rocket.ehcrea.com/"><img src="img/fly-home.webp" alt="A capsule glowing as it re-enters the atmosphere above the clouds" width="560" height="315" loading="lazy"><span>Come home</span></a>
+      <a href="https://rocket.ehcrea.com/"><img src="img/fly-dock.webp" alt="A capsule approaching a space station above the Earth" width="560" height="315" loading="lazy"><span>Dock with the station</span></a>
+      <a href="https://rocket.ehcrea.com/"><img src="img/fly-moon.webp" alt="A lunar lander touching down on the grey surface of the Moon" width="560" height="315" loading="lazy"><span>Land on the Moon</span></a>
+    </div>
+  </div>
+  <div class="moon" id="moon" data-alt="384400000" data-name="The Moon">
+    <div class="moonball" aria-hidden="true"></div>
+    <p><b>384,400 km.</b> You made it to the Moon. Time to head home and do some sums.</p>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="band ground" id="tools">
+  <div class="wrap">
+    <div class="head">
+      <h2>Run the numbers. Then give the go.</h2>
+      <p class="lead">Eleven free calculators for mechanical and precision design. They run in your browser, with no install and no account, and most export a PDF report.</p>
+      <a class="btn" href="https://tools.ehcrea.com/">Browse all tools</a>
+    </div>
+    <div class="tools" id="toolGrid"></div>
+  </div>
+</section>
+
+<!-- APPS -->
+<section class="band apps" id="apps">
+  <div class="wrap">
+    <h2>On the App Store</h2>
+    <div class="appgrid">
+      <article>
+        <img src="img/icon-renew.webp" alt="" width="80" height="80">
+        <h3>Renew: Replacement Tracker</h3>
+        <p>Never forget to change a filter again. Renew reminds you when it's time to replace filters, brush heads and everything else that wears out. For iPhone, iPad and Mac.</p>
+        <p class="links"><a class="btn light" href="https://apps.apple.com/us/app/renew-replacement-tracker/id6824169435">Download on the App Store</a> <a href="https://ehcrea.github.io/renew-site/">Learn more</a></p>
+      </article>
+      <article>
+        <img src="img/icon-bloom.webp" alt="" width="80" height="80">
+        <h3>Balcony Bloom: Cozy Garden</h3>
+        <p>A cozy garden game for iPhone and iPad. Plant, water and harvest in real time, decorate your balcony and welcome feathered and furry visitors.</p>
+        <p class="links"><a class="btn light" href="https://apps.apple.com/us/app/balcony-bloom-cozy-garden/id6823035711">Download on the App Store</a> <a href="https://ehcrea.github.io/balconybloom-site/">Learn more</a></p>
+      </article>
+      <article class="next">
+        <img src="img/icon-grachtje.webp" alt="" width="80" height="80">
+        <h3>Grachtje: Canal House Builder</h3>
+        <p>Next up. A calm canal city builder for iPhone and iPad, free with no ads. In testing now.</p>
+        <p class="links"><a class="btn light" href="https://grachtje.ehcrea.com/">Coming soon</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3D + ABOUT + CONTACT -->
+<section class="band studio" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>3D design and printing</h2>
+      <p>Custom 3D-designed and 3D-printed gear for photography and video: mounts, adapters, rig parts and accessories, from first sketch to finished part. Backed by years of experience in electronics packaging for the defense industry.</p>
+      <p>ehcrea is the studio of <a href="https://erentozlu.com">Eren Tozlu</a>, a mechanical design engineer in Eindhoven.</p>
+    </div>
+    <div class="talk">
+      <h2>Let's talk</h2>
+      <p>An app idea, a custom part or a design project? Send a message.</p>
+      <p class="links">
+        <a class="btn" href="https://ehcrea.com/#contact">Send a message</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/erentozlu/">LinkedIn</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 ehcrea · <a href="https://ehcrea.com">ehcrea.com</a> · <a href="https://erentozlu.com">erentozlu.com</a> · <a href="https://tools.ehcrea.com">tools.ehcrea.com</a></p>
+  <p class="social">
+    <a href="https://www.instagram.com/ehcrea.studio">Instagram</a>
+    <a href="https://www.facebook.com/ehcrea.studio">Facebook</a>
+    <a href="https://www.tiktok.com/@ehcrea.studio">TikTok</a>
+  </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
